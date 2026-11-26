@@ -1,0 +1,6 @@
+pyTelegramBotAPI>=4.14.0
+requests>=2.31.0
+urllib3>=2.0.0
+
+# local turnstile solver (optional but recommended)
+playwright>=1.40.0
